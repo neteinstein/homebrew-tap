@@ -7,9 +7,9 @@
 class Bedtime < Formula
   desc "Menu bar app that winds your Mac down at night: mute, dim, warm, Focus, quit apps"
   homepage "https://github.com/neteinstein/MacOS-Bedtime"
-  url "https://github.com/neteinstein/MacOS-Bedtime/archive/270f86a9ee7901f38b2d7a5ec24814585d827e8a.tar.gz"
-  version "1.0.0"
-  sha256 "6a79fa3d20cadc6ad1be3895eb5d76655f638fcde0ca59098002df0e148dd586"
+  url "https://github.com/neteinstein/MacOS-Bedtime/archive/16a3474fc8118857d2874283c39e2d081f3863d0.tar.gz"
+  version "1.0.1"
+  sha256 "4759e2cf87d9ca2c2bb1bffed307025d1391f5cd7a0f2cf00028dd0d6d75f1f9"
   license "SUL-1.0"
   head "https://github.com/neteinstein/MacOS-Bedtime.git", branch: "main"
 
