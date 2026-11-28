@@ -31,3 +31,18 @@ open "$(brew --prefix)/opt/macos-dns-changer/Private DNS.app"
 
 `brew install --HEAD neteinstein/tap/macos-dns-changer` builds the latest `main` instead of the
 pinned version. Update with `brew update && brew upgrade macos-dns-changer`.
+
+## [Bedtime](https://github.com/neteinstein/MacOS-Bedtime)
+
+A macOS menu bar app that winds your Mac down at night on rules you set: it mutes the sound and
+brings it back in the morning, dims and warms the screen, turns on a Focus, quits the apps that
+keep you up and reminds you it's time. The formula builds it from source on your Mac (needs
+macOS 14+ and the Xcode 15+ command line tools).
+
+```bash
+brew install neteinstein/tap/bedtime
+open "$(brew --prefix)/opt/bedtime/Bedtime.app"
+```
+
+`brew install --HEAD neteinstein/tap/bedtime` builds the latest `main` instead of the pinned
+version. Update with `brew update && brew upgrade bedtime`.
