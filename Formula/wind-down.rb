@@ -8,14 +8,11 @@
 class WindDown < Formula
   desc "Menu bar app that winds your Mac down at night: mute, dim, warm, Focus, quit apps"
   homepage "https://github.com/neteinstein/MacOS-Wind-down"
-  # Pinned by git commit rather than a tarball checksum: a GitHub archive's checksum changes when
-  # the repository is renamed (MacOS-Bedtime to MacOS-Wind-down), and a clone doesn't. The old
-  # address redirects to the new one.
-  url "https://github.com/neteinstein/MacOS-Bedtime.git",
-      revision: "90b441385078bdd376379ef9511f3350e6fa1a31"
-  version "1.0.3"
+  url "https://github.com/neteinstein/MacOS-Wind-down/archive/794bbdcbe92ebf4a61fb1b499d6a1bd7fd45ce5f.tar.gz"
+  version "1.0.4"
+  sha256 "90c8df42bd64fb0352a4bb1edbb70c89bde9e18001de3d634d95fb4b44ee6a3f"
   license "SUL-1.0"
-  head "https://github.com/neteinstein/MacOS-Bedtime.git", branch: "main"
+  head "https://github.com/neteinstein/MacOS-Wind-down.git", branch: "main"
 
   depends_on macos: :sonoma
 
