@@ -8,9 +8,9 @@
 class WindDown < Formula
   desc "Menu bar app that winds your Mac down at night: mute, dim, warm, Focus, quit apps"
   homepage "https://github.com/neteinstein/MacOS-Wind-down"
-  url "https://github.com/neteinstein/MacOS-Wind-down/archive/dcd6cedbefcd37d7684330bcb3480e6c9fd78962.tar.gz"
-  version "1.0.5"
-  sha256 "3ab96006aff307fe385945b983173323b1af10348f3839a8170ffb92dac5196e"
+  url "https://github.com/neteinstein/MacOS-Wind-down/archive/c82ec0c490f5c3fbcd89bb109b5e1ae1f7694625.tar.gz"
+  version "1.0.6"
+  sha256 "e0b0cfa9ced39e895d40fc1181851dfafe7958a39a94d5c03c3fd652cc230248"
   license "SUL-1.0"
   head "https://github.com/neteinstein/MacOS-Wind-down.git", branch: "main"
 
