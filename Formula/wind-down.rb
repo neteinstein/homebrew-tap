@@ -7,12 +7,12 @@
 #   curl -L <url> | shasum -a 256
 class WindDown < Formula
   desc "Menu bar app that winds your Mac down at night: mute, dim, warm, Focus, quit apps"
-  homepage "https://github.com/neteinstein/MacOS-Wind-down"
-  url "https://github.com/neteinstein/MacOS-Wind-down/archive/e5571d37da0975ce9abf18d2b7a324036a71981a.tar.gz"
-  version "1.0.8"
-  sha256 "73d0b2d12d4ec550cb4aed548d08374bf82eb0f53f8ecd06866c66bf277e37ec"
+  homepage "https://github.com/neteinstein/Wind-down"
+  url "https://github.com/neteinstein/Wind-down/archive/423cc34bd4a4146410c20d1b87c0c7a0c42725a1.tar.gz"
+  version "1.0.9"
+  sha256 "71ae11bf6465f467f68ef4dff9c0dddbf624fbb0c59828231e5717c640e90cfc"
   license "SUL-1.0"
-  head "https://github.com/neteinstein/MacOS-Wind-down.git", branch: "main"
+  head "https://github.com/neteinstein/Wind-down.git", branch: "main"
 
   depends_on macos: :sonoma
 
