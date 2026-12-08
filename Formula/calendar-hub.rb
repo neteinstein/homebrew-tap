@@ -8,18 +8,26 @@
 class CalendarHub < Formula
   desc "Menu bar app that copies secondary-calendar meetings into your main calendar"
   homepage "https://github.com/neteinstein/Calendar-Hub"
-  url "https://github.com/neteinstein/Calendar-Hub/archive/35d2d1886aa8924c247eb061ea9c87de2ddde674.tar.gz"
-  version "2.1.19"
-  sha256 "3c2c78f5337d6f79dc29b5410d6ee49514c303cca37e3ecd4e98df09b43da97d"
+  url "https://github.com/neteinstein/Calendar-Hub/archive/a97a404ec68340db23431ec336e412a066d6ea84.tar.gz"
+  version "2.1.20"
+  sha256 "72ba4a336c2e58536c29d1feac122f2fc35646cda437565b610f7f29a224ba1d"
   license "SUL-1.0"
   head "https://github.com/neteinstein/Calendar-Hub.git", branch: "main"
 
   depends_on macos: :sonoma
 
+  # On macOS 27 and later, SwiftUI's @State is a macro, and the compiler plugin that expands it
+  # comes with Xcode, not with the Command Line Tools. Without Xcode, Homebrew says so instead of
+  # failing on compiler errors. scripts/build-app.sh then builds with that Xcode even when
+  # xcode-select still points at the Command Line Tools.
+  on_golden_gate :or_newer do
+    depends_on xcode: :build
+  end
+
   def install
-    # Builds with the system Swift toolchain (Xcode 15+ command line tools are enough)
-    # and ad-hoc signs, exactly like a manual source build. SwiftPM's own sandbox can't
-    # nest inside Homebrew's build sandbox ("sandbox_apply: Operation not permitted").
+    # Builds with the system Swift toolchain (up to macOS 26, the Xcode 15+ command line tools
+    # are enough) and ad-hoc signs, exactly like a manual source build. SwiftPM's own sandbox
+    # can't nest inside Homebrew's build sandbox ("sandbox_apply: Operation not permitted").
     system "scripts/build-app.sh", "--disable-sandbox"
     prefix.install "build/Calendar Hub.app"
     # Until 2.0.19 the app was Calendar Sync, formula calendar-sync. Its update script and
