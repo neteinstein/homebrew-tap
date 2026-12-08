@@ -32,7 +32,7 @@ open "$(brew --prefix)/opt/macos-dns-changer/Private DNS.app"
 `brew install --HEAD neteinstein/tap/macos-dns-changer` builds the latest `main` instead of the
 pinned version. Update with `brew update && brew upgrade macos-dns-changer`.
 
-## [Wind-down](https://github.com/neteinstein/MacOS-Wind-down)
+## [Wind-down](https://github.com/neteinstein/Wind-down)
 
 A macOS menu bar app that winds your Mac down at night on rules you set: it mutes the sound and
 brings it back in the morning, dims and warms the screen, turns on a Focus, quits the apps that
