@@ -18,6 +18,21 @@ pinned version. Update with `brew update && brew upgrade calendar-hub`.
 
 Calendar Hub was called Calendar Sync (formula `calendar-sync`) up to 2.0.19. `brew update` picks up the rename and `brew upgrade` moves an existing install across.
 
+## [Delivery Hub](https://github.com/neteinstein/DeliveryTracking)
+
+A macOS menu bar app that lists the parcels you're waiting for by the day they're expected, each
+tagged with the shop it came from and the carrier that brings it, with the tracking number and
+the pickup PIN at hand. The formula builds it from source on your Mac (needs macOS 14+ and the
+Xcode 16+ command line tools; on macOS 27 and later, Xcode itself).
+
+```bash
+brew install neteinstein/tap/delivery-hub
+open "$(brew --prefix)/opt/delivery-hub/Delivery Hub.app"
+```
+
+`brew install --HEAD neteinstein/tap/delivery-hub` builds the latest `main` instead of the pinned
+version. Update with `brew update && brew upgrade delivery-hub`.
+
 ## [Private DNS](https://github.com/neteinstein/MacOS-MenuBar-DNS-Changer)
 
 A macOS menu bar app that turns on encrypted DNS (DNS over TLS) with a provider you choose, in one
