@@ -7,9 +7,9 @@
 class DeliveryHub < Formula
   desc "Menu bar app that lists your parcels by the day they're expected"
   homepage "https://github.com/neteinstein/DeliveryTracking"
-  url "https://github.com/neteinstein/DeliveryTracking/archive/e8910106c7cc56b65b23740b5a77ad1cc332a0ad.tar.gz"
-  version "1.0.0"
-  sha256 "dd87cf3dae4b6bc40b216357031de6047289a167454ebe3255eee3700c26e783"
+  url "https://github.com/neteinstein/DeliveryTracking/archive/eeb0782c6c9a391e3892bc1f51278cb4429cad19.tar.gz"
+  version "1.0.1"
+  sha256 "a910c83703598dc9d97f22233f994228185b10ee573ef3d908a3672a4a65b844"
   license "SUL-1.0"
   head "https://github.com/neteinstein/DeliveryTracking.git", branch: "main"
 
@@ -63,7 +63,7 @@ class DeliveryHub < Formula
         open "#{opt_prefix}/Delivery Hub.app"
 
       The build is ad-hoc signed, so if you use live tracking macOS may ask
-      once more, after an upgrade, to let Delivery Hub read its 17TRACK key
+      once more, after an upgrade, to let Delivery Hub read its tracking key
       from your keychain. Your deliveries and settings are kept.
     EOS
   end
