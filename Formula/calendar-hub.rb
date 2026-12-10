@@ -8,9 +8,9 @@
 class CalendarHub < Formula
   desc "Menu bar app that copies secondary-calendar meetings into your main calendar"
   homepage "https://github.com/neteinstein/Calendar-Hub"
-  url "https://github.com/neteinstein/Calendar-Hub/archive/f354e83083fa8e6cbc8675b1d37e9b284a270cf6.tar.gz"
-  version "2.1.22"
-  sha256 "590579b2d902dee54e60335abebcd63bbcea51d6f60f3cf740ac765b1b62f1ba"
+  url "https://github.com/neteinstein/Calendar-Hub/archive/424527d6574bc50b23951b15368cf94e0924d8a3.tar.gz"
+  version "2.1.23"
+  sha256 "ee5bffe90d0aa9577f2ca9c7309373f81daa173828dce5315aee46b12d3d458c"
   license "SUL-1.0"
   head "https://github.com/neteinstein/Calendar-Hub.git", branch: "main"
 
